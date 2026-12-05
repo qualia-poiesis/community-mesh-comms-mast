@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "community-mesh-comms-mast",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/community-mesh-comms-mast",
+  "entry_source": "source/community-mesh-comms-mast.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

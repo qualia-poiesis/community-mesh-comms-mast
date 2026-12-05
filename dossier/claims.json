@@ -1,0 +1,35 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "POIESIS-WP-COM-01",
+  "subject_id": "urn:qualia:design:community-mesh-comms-mast:rev1",
+  "did": "did:q42:design:community_mesh_comms_mast",
+  "title": "Community W3C-Solid Mesh Telecom Mast, Backhaul Dish & Solar Street Luminaire",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs (communications-mast, mast-node, street-light) and W3C-Solid mesh nodes in the Community Grounds illustration.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/community-mesh-comms-mast-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/community-mesh-comms-mast.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/community-mesh-comms-mast.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "mast_cantilever_vortex_shedding_sway",
+    "parabolic_backhaul_azimuth_fine_track",
+    "summit_mesh_beacon_and_router_pulse",
+    "cobra_head_luminaire_dusk_activation"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}

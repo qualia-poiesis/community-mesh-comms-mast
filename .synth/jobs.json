@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-community-mesh-comms-mast",
+      "kind": "compile",
+      "source": "source/community-mesh-comms-mast.vibe",
+      "out": "dist/community-mesh-comms-mast.hmc"
+    }
+  ]
+}
